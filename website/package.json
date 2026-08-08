@@ -10,6 +10,7 @@
     "test": "npx jest --watch",
     "lint": "eslint --cache",
     "lintAll": "eslint . --fix",
+    "lint:constants": "node scripts/lint-constants.js",
     "prepare": "cd .. && husky install",
     "cleanup-duplicates": "node scripts/cleanup_duplicate_constants.js",
     "check-images": "node ../.github/scripts/check-image-paths.js"
