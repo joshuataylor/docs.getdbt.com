@@ -1,0 +1,9 @@
+node_modules
+build
+.docusaurus
+.eslintcache
+.DS_Store
+.mise.local.toml
+*.log
+docker/Dockerfile_*
+.dockerignore
